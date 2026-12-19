@@ -57,7 +57,7 @@ the feature lists are short.
 | [ModFlow OrderFlow Analysis Suite](https://github.com/ModdySwag/ModFlow-OrderFlow-Analysis-Suite) | Tick-level orderflow analytics: footprint, cumulative delta, volume profile, DOM, tape, heatmap, replay and 20+ more views, across seven venue integrations. A distribution built on [OrderFlow-Analysis-Pro](https://github.com/mahmoud20138/OrderFlow-Analysis-Pro). | Windows | MIT |
 | [DeepSeek Usage Widget](https://github.com/ModdySwag/deepseek-usage-widget) | A small desktop widget that watches API spend: live balance, budget burn, session tracking and token estimates. | Windows | MIT |
 | [Resonance for Android](https://github.com/ModdySwag/resonance-android) | The Resonance studio in a phone shell: background playback, a player bar that follows you, and a fullscreen visualiser. | Android | GPL-2.0-or-later |
-| [motionstoodio](https://github.com/ModdySwag/motionstoodio) | Window animations for Windows 11. The landing page is up; the app is still in the workshop. | Windows | MIT |
+| [motionstoodio](https://github.com/ModdySwag/motionstoodio) | Moddy's one-man music production house in Adelaide — techno, drum & bass, garage, dubstep, written, mixed and mastered in-house. Records at [motionstoodio.com](https://motionstoodio.com/). | web | MIT |
 
 ## How these are built
 
