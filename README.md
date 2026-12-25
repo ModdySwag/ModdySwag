@@ -9,7 +9,7 @@
 <p align="center">
   <br>
   <a href="https://www.moddys.net"><img src="https://img.shields.io/badge/moddys.net-0E8C7C?style=flat-square" alt="moddys.net"></a>
-  <img src="https://img.shields.io/badge/licence-MIT%20%7C%20AGPL--3.0-0E8C7C?style=flat-square" alt="Licence: MIT or AGPL-3.0">
+  <img src="https://img.shields.io/badge/licence-open%20source-0E8C7C?style=flat-square" alt="Open-source licences: MIT, AGPL-3.0, GPL-2.0, LGPL-2.1">
   <img src="https://img.shields.io/badge/telemetry-none-FFB86B?style=flat-square" alt="No telemetry">
   <img src="https://img.shields.io/badge/runs%20on-Windows%20%C2%B7%20Android%20%C2%B7%20iOS%20%C2%B7%20web-0A7A6C?style=flat-square" alt="Windows, Android, iOS, web">
 </p>
@@ -33,8 +33,8 @@ the feature lists are short.
     <td width="54%" valign="top"><strong>SSH-it</strong> — a native Windows SSH workspace that drives the real OpenSSH client.<br><br>ConPTY terminal with a full VT parser, split panes and broadcast, an SFTP panel with dual panes, resume and mirror, jump chains with per-hop keys, MFA through the pane, and a session store that is just JSON files you can read. MIT.<br><br><code>Windows</code> · <code>C# / .NET</code> · <a href="https://github.com/ModdySwag/SSH-it/releases">Releases</a></td>
   </tr>
   <tr>
-    <td width="46%" valign="top"><a href="https://github.com/ModdySwag/world-radio-and-podcasts-android"><img src="assets/world-radio.jpg" width="100%" alt="MODDYS World Radio and Podcasts — the globe, station list and player"></a></td>
-    <td width="54%" valign="top"><strong>MODDYS World Radio &amp; Podcasts</strong> — 71,577 live stations plus a 58,795-show podcast directory, on Android and iOS.<br><br>Keeps playing with the screen off and the app in the background, puts the station on your lock screen, and doesn't lose the ~11,600 stations that still stream over plain <code>http://</code>. Both apps ship the same shell script as the site, byte for byte.<br><br><code>Android</code> · <code>iOS</code> · <a href="https://github.com/ModdySwag/world-radio-and-podcasts-android/releases">Android build</a> · <a href="https://github.com/ModdySwag/world-radio-and-podcasts-ios/releases">iOS build</a></td>
+    <td width="46%" valign="top"><a href="https://moddys.net/radio.html"><img src="assets/world-radio.jpg" width="100%" alt="MODDYS World Radio and Podcasts — the globe, station list and player"></a></td>
+    <td width="54%" valign="top"><strong>MODDYS World Radio &amp; Podcasts</strong> — 71,577 live stations plus a 58,603-show podcast directory, on Android and iOS.<br><br>Keeps playing with the screen off and the app in the background, puts the station on your lock screen, and doesn't lose the ~11,600 stations that still stream over plain <code>http://</code>. Both apps ship the same shell script as the site, byte for byte.<br><br><code>Android</code> · <code>iOS</code> · <a href="https://moddys.net/radio.html">Listen in the browser</a></td>
   </tr>
   <tr>
     <td width="46%" valign="top"><a href="https://github.com/ModdySwag/PatternForge"><img src="assets/pattern-forge.jpg" width="100%" alt="Pattern Forge — the workstation view with the pattern editor"></a></td>
@@ -53,11 +53,11 @@ the feature lists are short.
 |:--|:--|:--|:--|
 | [Resonance Studio](https://github.com/ModdySwag/ResonanceStudio) | Binaural, monaural and isochronic sessions with noise beds — 124 ready sessions in 18 packs, and a real schedule editor built by re-implementing Gnaural's engine and file format for the browser. | Windows, web, Android | GPL-2.0-or-later |
 | [World Feed DB](https://github.com/ModdySwag/world-feed-db) | A self-healing registry of public live video feeds: map, globe, wall, multi-watch and a search you can filter by country, protocol and health. A row only counts as `live` when a real check proves it. | Windows, web | MIT |
-| [Hermes LCARS Dashboard](https://github.com/ModdySwag/Hermes-Dashboard-Multi-Themes-Edition) | A 13-theme LCARS reskin for the Hermes Agent web dashboard, with auto-heal so a Hermes update doesn't wipe it. | web | MIT |
+| [Hermes LCARS Dashboard](https://github.com/ModdySwag/Hermes-Dashboard-Multi-Themes-Edition) | A 13-theme LCARS reskin for the Hermes Agent classic dashboard and gateway Webapp, with auto-heal so a Hermes update doesn't wipe either renderer. | web | MIT |
 | [ModFlow OrderFlow Analysis Suite](https://github.com/ModdySwag/ModFlow-OrderFlow-Analysis-Suite) | Tick-level orderflow analytics: footprint, cumulative delta, volume profile, DOM, tape, heatmap, replay and 20+ more views, across seven venue integrations. A distribution built on [OrderFlow-Analysis-Pro](https://github.com/mahmoud20138/OrderFlow-Analysis-Pro). | Windows | MIT |
 | [DeepSeek Usage Widget](https://github.com/ModdySwag/deepseek-usage-widget) | A small desktop widget that watches API spend: live balance, budget burn, session tracking and token estimates. | Windows | MIT |
 | [Resonance for Android](https://github.com/ModdySwag/resonance-android) | The Resonance studio in a phone shell: background playback, a player bar that follows you, and a fullscreen visualiser. | Android | GPL-2.0-or-later |
-| [motionstoodio](https://github.com/ModdySwag/motionstoodio) | Moddy's one-man music production house in Adelaide — techno, drum & bass, garage, dubstep, written, mixed and mastered in-house. Records at [motionstoodio.com](https://motionstoodio.com/). | web | MIT |
+| [motionstoodio](https://github.com/ModdySwag/motionstoodio) | STUDIO-PC — a fan-made Windows 11 desktop that runs in a browser tab: windows, apps, files and settings, with no account. Not affiliated with Microsoft. The site is [motionstoodio.com](https://motionstoodio.com/). | web | MIT |
 
 ## How these are built
 
