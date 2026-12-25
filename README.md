@@ -14,6 +14,8 @@
   <img src="https://img.shields.io/badge/runs%20on-Windows%20%C2%B7%20Android%20%C2%B7%20iOS%20%C2%B7%20web-0A7A6C?style=flat-square" alt="Windows, Android, iOS, web">
 </p>
 
+<p align="center"><a href="https://moddys.net/portfolio/"><strong>The whole portfolio — 111 live pages, 18 projects, two domains →</strong></a></p>
+
 ## The short version
 
 I build small, sharp tools and give them away. A Windows SSH workspace. A pocket radio with
